@@ -6,4 +6,4 @@ anyways i hope you have a great day
 
 have a dapper fella to leave you entertained
 
-![chip in a dapper outfit](https://ibb.co/x3dH2P3)
+![chip in a dapper outfit](https://i.ibb.co/BwFNfdw/CHIP.jpg)
